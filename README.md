@@ -1,6 +1,3 @@
-# cohere_transcribe
-Cohere Transcribe interfejs www.
-
 # Cohere Transcribe 2.0 - Interfejs Flask na CPU
 
 <img width="1370" height="1792" alt="cohere" src="https://github.com/user-attachments/assets/a23f14ad-bd25-425f-8cca-ec20723658ac" />
