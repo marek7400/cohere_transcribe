@@ -3,6 +3,8 @@ Cohere Transcribe interfejs www.
 
 # Cohere Transcribe 2.0 - Interfejs Flask na CPU
 
+<img width="1370" height="1792" alt="cohere" src="https://github.com/user-attachments/assets/a23f14ad-bd25-425f-8cca-ec20723658ac" />
+
 Model: CohereLabs/cohere-transcribe-2.0 (2B) / Nano (450M)
 14 języków: pl, en, de, fr, es, it, pt, nl, el, ar, zh, ja, ko, vi
 Funkcje: transkrypcja, autodetekcja języka, verbatim/clean, word-level timestamps.
