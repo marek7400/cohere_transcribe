@@ -57,8 +57,7 @@ python app.py
 ```
 Otworz: http://localhost:5000
 
-## 2b. Wybor modelu + restart na WWW (NOWE)
-
+## 2b. Wybor modelu + restart na WWW 
 Na górze strony jest panel **Model** - nie musisz już edytować MODEL_ID ani restartować Flask ręcznie:
 
 - **Wybór modelu:** lista Nano / 2B + przycisk **Przełącz model** - wylądowuje stary, ładuje nowy w tle. Status odświeża się co 2.5 s.
